@@ -11,7 +11,7 @@ The table below is meant to serve as a guide to understand the basic organizatio
 
 The diagram below shows the reference dependencies that exist between the different component libraries that make up the Essentials Framework.
 
---- ARCH DRAWING ---
+![Architecture drawing](https://pepperdash.github.io/Essentials/Essentials%20High%20Level%20Architecture.png)
 
 ### Architecture
 
