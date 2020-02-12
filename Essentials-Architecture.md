@@ -83,7 +83,7 @@ At startup, the configuration file is read, and a ReadyEvent is fired. Upon bein
 
 For example, a `DeviceConfig` object:
 
-```chasrp
+```csharp
 namespace PepperDash.Essentials.Core.Config
 {
     public class DeviceConfig
