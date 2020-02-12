@@ -1,12 +1,14 @@
 # Welcome to the Essentials Documentation wiki!
 
-Essentials is framework for Crestron control system software development.
+Essentials is framework for Crestron control system software development, built upon the Crestron Simpl# Pro framework. It is a configuration-driven framework that can be used to create standalone programs or programs that support Simpl programs running in another program slot. 
+
+
 
 This area is clearly in-progress right now. Take a look at the links to the right. We are actively working on this documentation, so please be patient with us. If you have any comments, reach out to Heath and Neil.
 
 Thanks!
 
-# Open Source Collaborative Workflow
+## Open Source Collaborative Workflow
 
 The `master` branch always contain the latest stable version.  The `development` branch is used for most development efforts.
 
