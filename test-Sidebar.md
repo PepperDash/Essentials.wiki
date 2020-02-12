@@ -3,7 +3,7 @@ Testing...
 
 Home
 Essentials Architecture
-[Device Construction and Activation Phases](Construction-and-Activation-phases-concepts)
+[Device Construction and Activation Phases](/PepperDash/Essentials/wiki/Construction-and-Activation-phases-concepts#2-pre-activation)
 Communication Basics
 Debugging
 
