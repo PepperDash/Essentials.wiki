@@ -2,8 +2,8 @@
 * [Home](Home)
 
 **Get started**
-* Get Essentials
-* How to get started
+* [Get Essentials](Get-started#download-or-clone)
+* [How to get started](Get-started#how-to)
   
 **Technical documentation**
 
