@@ -4,7 +4,7 @@ This area is clearly in-progress right now. Take a look at the links to the righ
 
 Thanks!
 
-# Open Source Repository Workflow
+# Open Source Collaborative Workflow
 
 The `master` branch always contain the latest stable version.  The `development` branch is used for most development efforts.
 
