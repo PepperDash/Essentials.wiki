@@ -3,7 +3,7 @@ Testing...
 
 Home
 Essentials Architecture
-Device Construction and Activation Phases
+[Device Construction and Activation Phases](Construction-and-Activation-phases-concepts)
 Communication Basics
 Debugging
 
