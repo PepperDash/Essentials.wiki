@@ -1,8 +1,10 @@
-# [Home](Home)
+**Home**
+* [Home](Home)
 
-# [Essentials Architecture](Essentials-Architecture)
-## Subtopic
-## Subtopic
+**Architecture**
+* [Essentials Architecture](Essentials-Architecture)
+* Subtopic
+* Subtopic
 
 # [Plugins](Plugins)
 
