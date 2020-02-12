@@ -59,4 +59,4 @@ For additional info see the [article](SIMPL-Bridging).
 ## Template Essentials Plugin Repository
 Fork this repository when starting a new plugin.  The template repository uses the essentials-builds repository as a submodule.  This allows the plugin to reference a specific build version of Essentials.  You must make sure that you checkout the correct build of the Essentials-Builds repo that contains any dependencies that your plugin may rely on.
 
--- LINK to template plugin repo.
+[Essentials Plugin Template Repository](https://github.com/PepperDash/EssentialsPluginTemplate)
