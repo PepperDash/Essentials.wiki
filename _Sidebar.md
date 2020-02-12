@@ -7,7 +7,11 @@
   
 **Technical documentation**
 
-* [Standalone use](Standalone-Use)
+**Usage**
+* [Standalone Use](Standalone-Use)
+* [SIMPL Windows Bridging](SIMPL-Bridging)
+
+**Technical Documentation**
 * [Essentials Architecture](Essentials-Architecture)
   * Subtopic
   * Another
@@ -17,5 +21,5 @@
 * [Debugging](Debugging)
 * [Feedback Classes](Feedback-Classes)
 * [Connection Based Routing](Connection-Based-Routing)
-* [Glossary of Terms](Glossary-of-Terms)
 * [Supported Devices](Supported-Devices)
+* [Glossary of Terms](Glossary-of-Terms)
