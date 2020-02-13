@@ -2,6 +2,10 @@
 
 Configuration is central to Essentials. On this page we will cover configuration-related topics, including the important concept of configure-first and some details about the config file process.
 
+#### Classes Referenced
+
+* `PepperDash.Essentials.Core.Config.DeviceConfig`
+
 ### Configure-first development
 
 One of the primary concepts that has been adopted and must be adhered to when writing for Essentials framework is the concept of "configure first."  The simple version is: Write what you need to do in the related configuration file (and configuration tool) first, then write the code that runs from that configuration. This ensures that the running code can actually be configured in the "flat" structure of devices and rooms that Essentials uses. 

@@ -2,12 +2,15 @@
 
 In networked A/V systems, devices can use many different methods of communication. Com ports; TCP/IP sockets; Telnet; SSh... Generally, the data protocol and commands that are sent and received using any of these methods are the same, and it is not necessary for a device to need to know the details of the method of communication it is using.  A Samsung MDC protocol display in room 1, using RS232 speaks the same language as another Samsung MDC does in the next room using TCP/IP. For these, and most cases where the device doesn't really need to know its communication method, we introduce the `IBasicCommunication` interface.
 
-#### Classes covered
+#### Classes Referenced
 
+* `PepperDash.Core.IBasicCommunication`
+* `PepperDash.Core.ISocketStatus`
 * `PepperDash.Core.GenericTcpIpClient`
 * `PepperDash.Core.GenericSshClient`
 * `PepperDash.Core.GenericSecureTcpIpClient`
 * `PepperDash.Essentials.Core.ComPortController`
+* `PepperDash.Essentilas.Core.StatusMonitorBase`
 
 #### IBasicCommunication and ISocketStatus
 
@@ -55,7 +58,7 @@ Essentials uses dependency injection concepts in its start up phase. Simply, mos
 
 ![Communication Device factory](https://pepperdash.github.io/Essentials/comm-device-factory.png)
 
-The DeviceManager will contain two new devices after this: The Cisco codec, and the codec's `GenericSshClient`. This enables easier debugging of the client using console methods. Some devices like this codec will also have a `CommunicationMonitor` device, for Fusion and other reporting.
+The DeviceManager will contain two new devices after this: The Cisco codec, and the codec's `GenericSshClient`. This enables easier debugging of the client using console methods. Some devices like this codec will also have a `StatusMonitorBase` device, for Fusion and other reporting.
 
 > `ComPortController` is `IBasicCommunication` as well, but methods like `Connect()` and `Disconnect()` do nothing on these types.
 
