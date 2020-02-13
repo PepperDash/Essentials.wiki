@@ -61,3 +61,5 @@ The `master` branch always contain the latest stable version.  The `development`
 4. When the scope of the work for your branch is complete, make sure to rebase your branch in case further progress has been made since the repo was forked 
 5. Create a Pull Request to pull your branch into the appropriate branch in the main repository.
 6. Your Pull Request will be reviewed by our team and evaluated for inclusion into the main repository.
+
+Next: [Get started](Get-started)
