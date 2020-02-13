@@ -18,7 +18,7 @@ Or use the links to the right to navigate our documentation.
 
 ## Benefits
 
-* Increased hardware overhead compared to S+ and Simpl solutions
+* Reduced hardware overhead compared to S+ and Simpl solutions
 * Quick development cycle
 * Shared resources made easily available
 * More flexibility with less code

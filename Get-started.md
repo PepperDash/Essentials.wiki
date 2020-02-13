@@ -12,7 +12,7 @@ This section assumes knowledge of loading programs to and working with the file 
 
 To help understand Essentials Framework, we recommend starting with the current [Release build](https://github.com/PepperDash/Essentials-Builds) and loading it to a Crestron 3-Series processor.
 
-1. Load the PepperDashEssentials[version].cpz to the processor in program slot 1 and start the program by sendign console command `progload -p:1`
+1. Load the `PepperDashEssentials[version].cpz` to the processor in program slot 1 and start the program by sending console command `progload -p:1`
 1. On first boot, the Essentials Application will build the necessary configuration folder structure in the User/Program1/ path.
 1. Load `'Example Configuration/EssentialsHuddleRoom/configurationFile-HuddleSpace-2-Source.json'`  to the User/Program1/ folder.
 1. Reset the program via console `progreset -p:1`. The program will load the example configuration file.
