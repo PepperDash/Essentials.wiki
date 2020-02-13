@@ -62,4 +62,4 @@ The `master` branch always contain the latest stable version.  The `development`
 5. Create a Pull Request to pull your branch into the appropriate branch in the main repository.
 6. Your Pull Request will be reviewed by our team and evaluated for inclusion into the main repository.
 
-Next: [Get started](Get-started.md)
+Next: [Get started](Get-started)

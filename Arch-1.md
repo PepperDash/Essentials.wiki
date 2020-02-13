@@ -34,4 +34,4 @@ This flat structure ensures that every device in a system exists in one place an
 
 ![Architecture overview](https://pepperdash.github.io/Essentials/arch-overview.png)
 
-Next: [Configurable lifecycle](Arch-lifecycle.md)
+Next: [Configurable lifecycle](Arch-lifecycle)

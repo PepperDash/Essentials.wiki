@@ -11,10 +11,10 @@
 
 **Technical documentation**
 * [Essentials Architecture](Arch-summary)
-  * [Devices and DeviceManager](Arch-1.md)
-  * [Configurable lifecycle](Arch-lifecycle.md)
-  * [Activation phases](Arch-activate.md)
-  * [More](Arch-topics.md)
+  * [Devices and DeviceManager](Arch-1)
+  * [Configurable lifecycle](Arch-lifecycle)
+  * [Activation phases](Arch-activate)
+  * [More](Arch-topics)
 * [Plugins](Plugins)
 * [Communication Basics](Communication-Basics)
 * [Debugging](Debugging)

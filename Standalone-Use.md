@@ -21,4 +21,4 @@ By defining devices and a room in a JSON configuration file, Essentials can cont
     - Schedule awareness via Video Codec
     - One button meeting join for Video Calling (with supported Video Codec)
 
-Next: [Simpl Windows bridging](SIMPL-Bridging.md)
+Next: [Simpl Windows bridging](SIMPL-Bridging)
