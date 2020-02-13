@@ -1,16 +1,16 @@
-### Essentials connection-based routing
+## Essentials connection-based routing
 
-#### TL;DR
+### TL;DR
 
 Routing is defined by a connection graph.  A wiring diagram. Route-able devices are sources, midpoints, or destinations. Devices are connected by tie lines. Tie lines represent the cables connecting devices, and are of type audio, video or both. Routes are made by telling a destination to get an audio/video/combined route from a source.
 
-#### Summary
+### Summary
 
 Essentials routing is described by defining a graph of connections between devices in a system, typically in configuration. Audio, video and combination connections, like a wiring diagram. This graph is a collection of devices and tie lines, each tie line connecting a source device, source output port, destination device and destination input port. Tie lines are logically represented as a collection.
 
 When routes are to be executed, Essentials will use this connection graph to decide on routes from source to destination. Simply, a method call is made on a destination, which says “destination, find a way for source xyz to get to you.” An algorithm analyzes the tie lines, instantly walking backwards from the destination, down every connection until it finds a complete path from the source. If a connected path is found, the algorithm then walks forward through all midpoints and the destination, executing switches until the full route is complete. The developer or configurer only needs to say “destination, get source xyz” and Essentials figures out how, regardless of what devices lie in between.
 
-#### Example system, a simple presentation system
+### Example system, a simple presentation system
 
 The diagram below shows the connections in a simple presentation system, with a few variations in connection paths. Example routes will be described following the diagram.
 

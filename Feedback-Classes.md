@@ -1,4 +1,4 @@
-### Feedbacks
+## Feedback classes
 
 The various Feedback classes are like "signals". They can enable various events, and are designed to be used where we need small data events to be sent without requiring custom handlers.
 
