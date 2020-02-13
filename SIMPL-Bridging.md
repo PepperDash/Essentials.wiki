@@ -5,7 +5,7 @@ Essentials allows for devices defined within the SIMPL# Pro application to be br
 Some of the main advantages are:
 
 1. The ability to instantiate devices from configuration.
-1. The ability to leverage C# concepts to handle data intensive tasks (Serialization/Deserialization of JSON/XML, etc.).
+1. The ability to leverage C# concepts to handle data intensive tasks (Serialization/Deserialization of JSON/XML, cyrptography, etc.).
 1. The ability to reuse the same compiled SIMPL Windows program (regardless of target processor type) by offloading all the variables that may be room or hardware specific to Essentials.
 1. The ability to handle multiple communciation types generically without changing the SIMPL Program (TCP/UDP/SSH/HTTP/HTTPS/CEC, etc.)
 1. Much faster development cycle
