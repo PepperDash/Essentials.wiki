@@ -10,8 +10,6 @@ Essentials is a collection of C# libraries that can be used in many ways. It is 
 
 The table below is a guide to understand the basic organization of code concepts within the various libraries that make up the architecture.
 
-_Todo, try a text-based table:_
-
 ![Table](https://pepperdash.github.io/Essentials/arch-table.PNG)
 
 The diagram below shows the reference dependencies that exist between the different component libraries that make up the Essentials Framework.
