@@ -25,7 +25,6 @@ Or use the links to the right to navigate our documentation.
 * Configurable using simple JSON files
 * Is awesome
 
-Click here to see more benefit examples
 
 ---
 
