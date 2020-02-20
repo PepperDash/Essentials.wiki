@@ -20,5 +20,6 @@
 * [Debugging](Debugging)
 * [Feedback Classes](Feedback-Classes)
 * [Connection Based Routing](Connection-Based-Routing)
+* [Configuration Structure](ConfigurationStructure)
 * [Supported Devices](Supported-Devices)
 * [Glossary of Terms](Glossary-of-Terms)
