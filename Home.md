@@ -25,7 +25,6 @@ Or use the links to the right to navigate our documentation.
 * Configurable using simple JSON files
 * Is awesome
 
-
 ---
 
 ## Documentation
@@ -52,7 +51,7 @@ The `master` branch always contain the latest stable version.  The `development`
 
 [GitFlow](https://nvie.com/posts/a-successful-git-branching-model/) will be used as the workflow for this collaborative project.  To contribute, follow this process:
 
-1. Fork this repository
+1. Fork this repository ([More Info](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/working-with-forks))
 2. Create a branch using standard GitFlow branch prefixes (feature/hotfix/bugfix) followed by a descriptive name.
     - Example: `feature/add-awesomeness`,`bugfix/wow-im-dumb` or `hotfix/really-big-oops`
     - When working on a new feature or bugfix, branch from the `development` branch.  When working on a hotfix, branch from `master`.
