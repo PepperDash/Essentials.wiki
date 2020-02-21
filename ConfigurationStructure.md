@@ -8,7 +8,7 @@ At a high level, the idea is to define a template of all of the common configura
 
 ## Top Level Object Structure (Double Config)
 
-``` json
+``` 
 {
     // This object is deserialized to type PepperDash.Essentials.Core.Config.EssentialsConfig
 
@@ -64,7 +64,7 @@ The idea being that configuration values that are common to all systems can be s
 
 Below is an example of a double configuration containing both template and system properties.
 
-``` json
+``` 
 {
 	"template": {
 		"info": {
@@ -93,7 +93,7 @@ Below is an example of a double configuration containing both template and syste
 }
 ```
 Below is an example of the result of merging the above double configuration example into a single configuration.
-``` json
+``` 
 {
 	"info": {
 		"name": "System Name",							// Since this property existed in both the template and system, the system value replaces the template value after the merge
@@ -111,7 +111,7 @@ Below is an example of the result of merging the above double configuration exam
 ---
 ## Device Object Structure
 The devices array is meant to hold a series of device objects.  The basic device object structure is defined below.
-``` json
+``` 
 {
 	"key": "someUniqueString",	// *required* a unique string
     "name": "A friendly Name",	// *required* a friendly name meant for display to users
@@ -147,7 +147,7 @@ Some additional details about specific properties that are important to note:
 
 ## The Device Properties.Control Object
 The control object inside properties has some reserved properties that are used by configuration tools and Essentials that require some caution.
-``` json
+``` 
 {
     "properties": {				// *required* an object where the configurable properties of the device are contained
     	"control": {			// an object to contain all of the properties to connect to and control the device
@@ -183,7 +183,7 @@ The control object inside properties has some reserved properties that are used 
 ## Device Merging
 The following examples illustrate how the device key and uid properties affect how devices are merged together in a double configuration scenario.  In order for a template device and a system device to merge, they must have the same key and uid values
 
-``` json
+``` 
 {
 	"template": {
 		"info": {
@@ -239,7 +239,7 @@ The following examples illustrate how the device key and uid properties affect h
 }
 ```
 Below is an example of the result of merging the above double configuration example into a single configuration.  
-``` json
+``` 
 {
 	"info": {
 		"name": "System Name",
