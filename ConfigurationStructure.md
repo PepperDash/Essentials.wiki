@@ -29,7 +29,7 @@ At a high level, the idea is to define a template of all of the common configura
 
 ## Object Structure for `template` and `system` (`PepperDash.Essentials.Core.EssentialsConfig`)
 
-``` json
+``` 
 {
      "info": { 
         // This object is deserialized to type PepperDash.Essentials.Core.Config.InfoConfig
