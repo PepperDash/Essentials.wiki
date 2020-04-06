@@ -9,6 +9,7 @@ In order to facilitate this loose coupling, Essentials devices go through five p
 #### Classes Referenced
 
 * `PepperDash.Core.Device`
+* `PepperDash.Essentials.Core.EssentialsDevice`
 * `PepperDash.Essentials.Core.DeviceManager`
 * `PepperDash.Essentials.Core.Privacy.MicrophonePrivacyController`
 
