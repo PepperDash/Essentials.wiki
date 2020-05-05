@@ -1,5 +1,7 @@
 ## What are Essentials Plugins?
 
+**Note : this entry is out of date - please see [Plugins - Updated](Plugins-Updated)**
+
 Plugins are SIMPL# Pro libraries that reference the Essentials Framework and can be loaded into an Essentials Application at runtime to extend functionality beyond what the Essentials Framework provides on its own.
 
 ## Why Use Plugins?
