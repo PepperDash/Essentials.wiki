@@ -1,8 +1,8 @@
-## Feedback classes
+# Feedback classes
 
 The various Feedback classes are like "signals". They can enable various events, and are designed to be used where we need small data events to be sent without requiring custom handlers.
 
-### Why Feedbacks?
+## Why Feedbacks?
 
 We have been writing "code" in an environment, Simpl, for years and have taken for granted the power that signals in that environment give us. With the release of the ability to develop in C#, we have been handed a massive set of tools to potentially make our lives better, but because of the age and limited scope of the .NET 3.5 Compact Framework, many of the things that have been very easy to do in the past have become challenging or bulky to write. Crestron classes have things called "Sigs", which are a less-functional version of the signal that we used in Simpl, but we have no ability to use our own Sigs around our own classes. This forces us to break out of the constraints and mindset of Simpl programming, but simultaneously keeps us partially bound to the "old way" of doing things.
 
@@ -10,7 +10,7 @@ Signals as we have known them since Simpl came around are great. They allow a ce
 
 Enter the Feedback. We want to define simple events that can be attached to various things - TP Sigs, EISC, event handlers - and maintain their own state. This simplifies the interface to various device classes, and allows us to define functional, simple classes with well-defined means of connecting them together.
 
-#### Feedbacks are similar to signals
+### Feedbacks are similar to signals
 
 Feedbacks can:
 
@@ -27,7 +27,7 @@ A Feedback is defined on a class using a C# construct called a `Func`. A `Func` 
 
 The following `IntFeedback` returns the value of the `_VolumeLevel` field in this display class:
 
-```
+```cs
 public class MyDisplay
 {
     public IntFeedback VolumeLevelFeedback { get; private set; }
@@ -43,7 +43,7 @@ public class MyDisplay
 
 This BoolFeedback, adapted from the DmTx201Controller class, defines the `Func` first, and then creates the BoolFeedback using that `Func`. The value returned is true if the input is the digital-HDMI connection, and the TX hardware's VideoAttributes.HdcpActiveFeedback is true as well.
 
-```
+```cs
 public class MyTx
 {
     public BoolFeedback HdcpActiveFeedback { get; private set; }
@@ -65,7 +65,7 @@ public class MyTx
 
 In your classes, when you need to update the objects listening to a Feedback, you will call MyFeedback.FireUpdate() inside your class. This will trigger the evaluation of the Func value, update any linked Sigs, and fire the OutputChange event.
 
-```
+```cs
 int _VolumeLevel;
 
 void ComDataChanged(string data) // volume=77
@@ -81,7 +81,7 @@ void ComDataChanged(string data) // volume=77
 
 Feedbacks of the various types have BoolValue, IntValue, UShortValue, and StringValue properties that return the current value of the Feedback.
 
-```
+```cs
 if (MyTxDevice.HdcpActiveFeedback.BoolValue)
 {
     ... do something that needs to happen when HDCP is active ...
@@ -89,7 +89,7 @@ if (MyTxDevice.HdcpActiveFeedback.BoolValue)
 
 Feedbacks all share an OutputChange event, that fires an event with an empty EventArgs object. The event handler can go get the appropriate \*Value property when the event fires. The example below is a bit contrived, but explains the idea.
 
-```
+```cs
     ...
     MyDisplayDevice.VolumeLevelFeedback.OutputChange += MyDisplayVolumeHandler;
 
@@ -105,7 +105,7 @@ Feedbacks also have a LinkInputSig(\*InputSig sig) method that can directly trig
 
 As well as updating upon change, the Feedback will set the Sig's value to the Feedback value upon calling the LinkInputSig method. This eliminates the need to walk through an object, property-by-property, and update several Sig values - as well as setting up to watch those values for changes. It is all handled in one step.
 
-```
+```cs
 public class MyClass
 {
     Tsw760 MyTp;

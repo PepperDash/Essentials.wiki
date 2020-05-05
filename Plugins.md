@@ -1,4 +1,4 @@
-## What are Essentials Plugins?
+# What are Essentials Plugins?
 
 **Note : this entry is out of date - please see [Plugins - Updated](Plugins-Updated)**
 

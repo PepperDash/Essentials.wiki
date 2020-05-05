@@ -23,6 +23,4 @@ To help understand Essentials Framework, we recommend starting with the current 
 1. Run the command `devjson:1 {"deviceKey":"display-1","methodName":"PowerOn", "params": []}`. This will call the method PowerOn() on the device with key "display-1".
 1. Run the provided example XPanel SmartGraphics project and connect to your processor at the appropriate IPID.
 
-
-
 Next: [Standalone use](Standalone-Use)

@@ -1,4 +1,4 @@
-## Methods of Debugging
+# Methods of Debugging
 
 1. You can use Visual Studio step debugging
    - Pros:
@@ -35,7 +35,7 @@ In code, the most useful method is `Debug.Console()` which has several overloads
 
 All statements printed to console are prefixed by a timestamp which can be greatly helpful in debugging order of operations.
 
-```csharp
+```cs
 // The most basic use, sets the level (0) and the message to print.
 Debug.Console(0, "Hello World");
 // prints: [timestamp]App 1:Hello World
@@ -67,7 +67,7 @@ Gets or sets the current debug level where 0 is the lowest setting and 2 is the 
 
 Example:
 
-```
+```sh
 RMC3>appdebug:1 // Gets current level
 RMC3>AppDebug level = 0
 
@@ -83,7 +83,7 @@ Prints in the form [deviceKey] deviceName
 
 Example:
 
-```
+```sh
 // Get the list of devices for program 1
 RMC3>devlist:1
 
@@ -124,7 +124,7 @@ Gets the list of public properties on the device with the corresponding `deviceK
 
 Example:
 
-```
+```sh
 // Get the properties on the device with Key 'cec-1-cec'
 // This device happens to be a CEC port on a DM-TX-201-C's HDMI input
 RMC3>devprops:1 cec-1-cec
@@ -169,7 +169,7 @@ Gets the list of public methods available on the device
 
 Example:
 
-```
+```sh
 // Get the methods on the device with Key 'cec-1-cec'
 RMC3>devmethods:1 cec-1-cec
 [
@@ -214,7 +214,7 @@ This command is most useful for testing without access to hardware as it allows 
 
 Example:
 
-```
+```sh
 // This command will call the SendText(string text) method on the
 // device with the Key 'cec-1-cec' and pass in "hello world" as the
 // argument parameter.  On this particular device, it would cause

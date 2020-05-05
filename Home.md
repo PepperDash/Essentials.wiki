@@ -1,12 +1,11 @@
 # Welcome to PepperDash Essentials!
 
-
-
 PepperDash Essentials is an open-source framework for control systems, built on Crestron's Simpl# Pro framework. It can be configured as a standalone program capable of running a wide variety of system designs and can also be used to augment other Crestron programs.
 
 Essentials is a collection of C# libraries that can be used in many ways. It is a 100% configuration-driven framework that can be extended to add different workflows and behaviors, either through the addition of new device-types and classes, or via a plug-in mechanism. The framework is a collection of things that are all related and interconnected, but in general do not have strong dependencies on each other.
 
 ---
+
 ## Get started
 
 * [Download essentials build or clone repo](Get-started#)
@@ -54,10 +53,10 @@ The `master` branch always contain the latest stable version.  The `development`
 
 1. Fork this repository ([More Info](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/working-with-forks))
 2. Create a branch using standard GitFlow branch prefixes (feature/hotfix) followed by a descriptive name.
-    - Example: `feature/add-awesomeness` or `hotfix/really-big-oops`
-    -  When working on a new feature or bugfix, branch from the `development` branch.  When working on a hotfix, branch from `master`.
+    * Example: `feature/add-awesomeness` or `hotfix/really-big-oops`
+    * When working on a new feature or bugfix, branch from the `development` branch.  When working on a hotfix, branch from `master`.
 3. Make commits as necessary (often is better). And use concise, descriptive language, leveraging issue notation and/or [Closing Keywords](https://help.github.com/articles/closing-issues-using-keywords) to ensure any issues addressed by your work are referenced accordingly.
-4. When the scope of the work for your branch is complete, make sure to rebase your branch in case further progress has been made since the repo was forked 
+4. When the scope of the work for your branch is complete, make sure to rebase your branch in case further progress has been made since the repo was forked
 5. Create a Pull Request to pull your branch into the appropriate branch in the main repository.
 6. Your Pull Request will be reviewed by our team and evaluated for inclusion into the main repository.
 

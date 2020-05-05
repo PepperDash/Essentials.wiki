@@ -1,12 +1,12 @@
-## Essentials architecture 
+# Essentials architecture
 
-### Device and DeviceManager
+## Device and DeviceManager
 
 A `Device` (`PepperDash.Core.Device`) is a logical construct. It may represent a piece of hardware, a port, a socket, a collection of other devices/ports/constructs that define an operation, or any unit of logic that should be created at startup and exist independent of other devices.
 
 `DeviceManager` (`PepperDash.Essentials.Core.DeviceManager`) is the collection of all Devices. The collection of everything we control, and other business logic in a system. See the list below for what is typical in the device manager.
 
-### Flat system design
+## Flat system design
 
 In Essentials, most everything we do is focused in one layer: The Devices layer. This layer interacts with the physical Crestron and other hardware and logical constructs underneath, and is designed so that we rarely act directly on the often-inconsistent hardware layer. The `DeviceManager` is responsible for containing all of the devices in this layer.
 
@@ -30,7 +30,7 @@ In this flat design, we spin up devices, and then introduce them to their "cowor
 
 This flat structure ensures that every device in a system exists in one place and may be shared and reused with relative ease. There is no hierarchy.
 
-### Architecture drawing
+## Architecture drawing
 
 ![Architecture overview](https://pepperdash.github.io/Essentials/arch-overview.png)
 

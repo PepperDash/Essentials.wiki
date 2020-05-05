@@ -1,4 +1,4 @@
-## Essentials Configurable System Lifecycle 
+# Essentials Configurable System Lifecycle
 
 The diagram below describes how Essentials gets a program up and running.
 
