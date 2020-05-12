@@ -30,7 +30,7 @@ If the attribute is present, the join data is added to the publically available 
 
 ### JoinData
 
-```csharp
+```cs
 JoinData() { JoinNumber = 1, JoinSpan = 1 };
 ```
 
@@ -54,7 +54,7 @@ JoinMetadata() { Label = "Reports Online Status", JoinCapabilities = eJoinCapabi
 
 ```JoinCapabilities``` is represented by an enum defining the direction that the data is flowing for this join.  Appropriate values are:
 
-```csharp
+```cs
 public enum eJoinCapabilities
     {
         None = 0,
@@ -66,7 +66,7 @@ public enum eJoinCapabilities
 
 ```JoinType``` is represented by an enum defining the data type in SIMPL.  Appropriate values are:
 
-```csharp
+```cs
 public enum eJoinType
     {
         None = 0,
@@ -92,7 +92,7 @@ JoinDataComplete(JoinData data, JoinMetadata metadata);
 
 This is the join map for ```IBasicCommunication``` Devices
 
-```csharp
+```cs
 namespace PepperDash.Essentials.Core.Bridges
 {
     public class IBasicCommunicationJoinMap : JoinMapBaseAdvanced

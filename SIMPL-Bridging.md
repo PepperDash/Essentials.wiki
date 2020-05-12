@@ -147,7 +147,7 @@ Now that our devices have been built, we can refer to the device join maps to se
 
 See below:
 
-```csharp
+```cs
 namespace PepperDash.Essentials.Bridges
 {
     public class DisplayControllerJoinMap : JoinMapBase
@@ -270,7 +270,7 @@ VolumeUp = 5
 VolumeDown = 6  
 VolumeMute = 7  
 
-```csharp
+```cs
 namespace PepperDash.Essentials.Bridges
 {
     public class IBasicCommunicationJoinMap : JoinMapBase

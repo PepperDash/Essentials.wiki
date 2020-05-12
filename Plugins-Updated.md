@@ -25,7 +25,7 @@ for instantiating each class as defined by type.
 
 Note that multiple types can be loaded from the same plugin.
 
-```csharp
+```cs
 using System;
 using Crestron.SimplSharp;
 using Crestron.SimplSharpPro;
