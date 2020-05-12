@@ -22,7 +22,7 @@ One or more plugins can be loaded to the /user/ProgramX/plugins as .dlls or .cpl
 
 All plugin assemblies must contain a static method called LoadPlugin():
 
-```csharp
+```cs
 public class SomeDevice : Device , IBridge  //IBridge only needs to be implemented if using a bridge
 {
     // This string is used to define the minimum version of the

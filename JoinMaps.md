@@ -30,7 +30,7 @@ If the attribute is present, the join data is added to the publically available 
 
 ### JoinData
 
-```csharp
+```cs
 JoinData() { JoinNumber = 1, JoinSpan = 1 };
 ```
 
@@ -54,7 +54,7 @@ JoinMetadata() { Label = "Reports Online Status", JoinCapabilities = eJoinCapabi
 
 `JoinCapabilities` is represented by an enum defining the direction that the data is flowing for this join. Appropriate values are:
 
-```csharp
+```cs
 public enum eJoinCapabilities
     {
         None = 0,
@@ -66,7 +66,7 @@ public enum eJoinCapabilities
 
 `JoinType` is represented by an enum defining the data type in SIMPL. Appropriate values are:
 
-```csharp
+```cs
 public enum eJoinType
     {
         None = 0,
@@ -92,7 +92,7 @@ JoinDataComplete(JoinData data, JoinMetadata metadata);
 
 This is the join map for `IBasicCommunication` Devices
 
-```csharp
+```cs
 namespace PepperDash.Essentials.Core.Bridges
 {
     public class IBasicCommunicationJoinMap : JoinMapBaseAdvanced
@@ -134,7 +134,7 @@ namespace PepperDash.Essentials.Core.Bridges
 
 A mechanism for printing join maps to console from a running Essentials program is built in to Essentials.
 
-Given a single Generic Communication device with an offset of 11 and a key of "Com-1", defined on a bridge with a key of "Bridge-1" and IPID of A0, the command `getjoinmap Bridge-1 Com-1` would return:
+Given a single Generic Communication device with a `joinStart` of 11 and a key of "Com-1", defined on a bridge with a key of "Bridge-1" and IPID of A0, the command `getjoinmap Bridge-1 Com-1` would return:
 
 ```sh
 Join Map for device 'Com-1' on EISC 'Bridge-1':
@@ -142,14 +142,14 @@ GenericComm:
 
 Digitals:
 Found 2 Digital Joins
-Join Number: '1' | JoinSpan: '1' | Label : 'Connect' | Type: 'Digital' | Capabilities : 'FromSimpl'
-Join Number: '1' | JoinSpan: '1' | Label : 'Connected' | Type: 'Digital' | Capabilities : 'ToSimpl'
+Join Number: '11' | JoinSpan: '1' | Label : 'Connect' | Type: 'Digital' | Capabilities : 'FromSimpl'
+Join Number: '11' | JoinSpan: '1' | Label : 'Connected' | Type: 'Digital' | Capabilities : 'ToSimpl'
 Analogs:
 Found 1 Analog Joins
-Join Number: '1' | JoinSpan: '1' | Label : 'Status' | Type: 'Analog' | Capabilities : 'ToSimpl'
+Join Number: '11' | JoinSpan: '1' | Label : 'Status' | Type: 'Analog' | Capabilities : 'ToSimpl'
 Serials:
 Found 3 Serial Joins
-Join Number: '1' | JoinSpan: '1' | Label : 'Text Received From Remote Device' | Type: 'Serial' | Capabilities : 'FromSimpl'
-Join Number: '1' | JoinSpan: '1' | Label : 'Text Sent To Remote Device' | Type: 'Serial' | Capabilities : 'ToSimpl'
-Join Number: '2' | JoinSpan: '1' | Label : 'Set Port Config' | Type: 'Serial' | Capabilities : 'FromSimpl'
+Join Number: '11' | JoinSpan: '1' | Label : 'Text Received From Remote Device' | Type: 'Serial' | Capabilities : 'FromSimpl'
+Join Number: '11' | JoinSpan: '1' | Label : 'Text Sent To Remote Device' | Type: 'Serial' | Capabilities : 'ToSimpl'
+Join Number: '12' | JoinSpan: '1' | Label : 'Set Port Config' | Type: 'Serial' | Capabilities : 'FromSimpl'
 ```
