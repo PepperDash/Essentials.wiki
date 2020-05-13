@@ -7,7 +7,7 @@
   
 **Usage**
 * [Standalone Use](Standalone-Use)
-* [SIMPL Windows Bridging](SIMPL-Bridging-Updated)
+* [SIMPL Windows Bridging](SIMPL-Bridging)
 * [Join Maps](JoinMaps)
 
 **Technical documentation**
@@ -16,7 +16,7 @@
   * [Configurable lifecycle](Arch-lifecycle)
   * [Activation phases](Arch-activate)
   * [More](Arch-topics)
-* [Plugins](Plugins-Updated)
+* [Plugins](Plugins)
 * [Communication Basics](Communication-Basics)
 * [Debugging](Debugging)
 * [Feedback Classes](Feedback-Classes)
