@@ -8,7 +8,7 @@
 **Usage**
 * [Standalone Use](Standalone-Use)
 * [SIMPL Windows Bridging](SIMPL-Bridging)
-* [Join Maps](JoinMaps)
+  * [Join Maps](JoinMaps)
 
 **Technical documentation**
 * [Essentials Architecture](Arch-summary)
