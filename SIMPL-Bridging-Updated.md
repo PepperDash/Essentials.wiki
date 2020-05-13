@@ -102,7 +102,7 @@ Let's consider the following Essentials Configuration:
                 "uid": 4,
                 "name": "BridgeToDevices",
                 "group": "api",
-                "type": "eiscApi",
+                "type": "eiscapiadv",
                 "properties": {
                     "control": {
                         "tcpSshProperties": {
