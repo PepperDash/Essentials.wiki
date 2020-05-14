@@ -9,6 +9,10 @@
 * [Standalone Use](Standalone-Use)
 * [SIMPL Windows Bridging](SIMPL-Bridging)
   * [Join Maps](JoinMaps)
+  * [Bridging to Hardware Resources](Bridging-To-Hardware-Resources)
+    * [GenericComm Bridging](GenericComm)
+    * [RelayOutput Bridging](RelayOutput)
+    * [Digital Input Bridging](DigitalInput)
 
 **Technical documentation**
 * [Essentials Architecture](Arch-summary)
