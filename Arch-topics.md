@@ -4,7 +4,7 @@ Configuration is central to Essentials. On this page we will cover configuration
 
 ## Classes Referenced
 
-* `PepperDash.Essentials.Core.Config.DeviceConfig`
+- `PepperDash.Essentials.Core.Config.DeviceConfig`
 
 ## Configure-first development
 
@@ -34,13 +34,13 @@ In Essentials, most everything we do is focused in one layer: The Devices layer.
 
 Types of devices:
 
-* Rooms
-* Sources
-* Codecs, DSPs, displays, routing hardware
-* IR Ports, Com ports, SSh Clients, ...
-* Occupancy sensors and relay-driven devices
-* Logical devices that manage multiple devices and other business, like shade or lighting scene controllers
-* Fusion connectors to rooms
+- Rooms
+- Sources
+- Codecs, DSPs, displays, routing hardware
+- IR Ports, Com ports, SSh Clients, ...
+- Occupancy sensors and relay-driven devices
+- Logical devices that manage multiple devices and other business, like shade or lighting scene controllers
+- Fusion connectors to rooms
 
 A Device doesn't always represent a physical piece of hardware, but rather a logical construct that "does something" and is used by one or more other devices in the running program. For example, we create a room device, and its corresponding Fusion device, and that room has a Cisco codec device, with an attached SSh client device. All of these lie in a flat collection in the `DeviceManager`.
 
@@ -76,11 +76,11 @@ Often, code is written and tested first without consideration for configurabilit
 
 At the heart of the Essentials framework is the configuration system. While not technically necessary for a system written with the Essentials framework, it is the preferred and, currently, the only way to build an Essentials system. The configuration file is JSON, and well-defined (but not well documented, yet). It is comprised of blocks:
 
-* info (object) Contains metadata about the config file
-* devices (array) Contains, well, the devices we intend to build and load
-* rooms (array, typically only one) Contains the rooms we need
-* sourceLists (object) Used by one or more rooms to represent list(s) of sources for those rooms
-* tieLines (array) Used by the routing system to discover routing between sources and displays
+- info (object) Contains metadata about the config file
+- devices (array) Contains, well, the devices we intend to build and load
+- rooms (array, typically only one) Contains the rooms we need
+- sourceLists (object) Used by one or more rooms to represent list(s) of sources for those rooms
+- tieLines (array) Used by the routing system to discover routing between sources and displays
 
 In addition, a downloaded Portal config file will most likely be in a template/system form, meaning that the file contains two main objects, representing the template configuration and its system-level overrides. Other metadata, such as Portal UUIDs or URLs may be present.
 
@@ -127,7 +127,7 @@ Once the ConfigReader has successfully read and deserialized the config file, th
 
 This ordering ensures that all devices are at least present before building tie lines and rooms. Rooms can be built without their required devices being present. In principle, this could break from the loosely-coupled goal we have described, but it is the clearest way to build the system in code. The goal is still to build a room class that doesn't have functional dependencies on devices that may not be ready for use.
 
-In each device/room step, a device factory process is called. We call subsequent device factory methods in the various libraries that make up Essentials until one of them returns a functional device. This allows us to break up the factory process into individual libraries, and not have a huge master list of types and build procedures. Here's part of the code:
+In each device/room step, a device factory process is called. We call subsequent device factory methods in the various libraries that make up Essentials until one of them returns a functional device. This allows us to break up the factory process into individual libraries, and not have a huge list of types and build procedures. Here's part of the code:
 
 ```cs
 // Try local factories first

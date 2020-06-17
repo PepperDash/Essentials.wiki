@@ -8,8 +8,8 @@ Essentials is a collection of C# libraries that can be used in many ways. It is 
 
 ## Get started
 
-* [Download essentials build or clone repo](Get-started#)
-* [How to get started](Get-started)
+- [Download essentials build or clone repo](Get-started#)
+- [How to get started](Get-started)
 
 Or use the links to the right to navigate our documentation.
 
@@ -17,13 +17,13 @@ Or use the links to the right to navigate our documentation.
 
 ## Benefits
 
-* Runs on Crestron 3-Series, **4-Series** and VC-4 Control System platforms
-* Reduced hardware overhead compared to S+ and Simpl solutions
-* Quick development cycle
-* Shared resources made easily available
-* More flexibility with less code
-* Configurable using simple JSON files
-* Is awesome
+- Runs on Crestron 3-Series, **4-Series** and VC-4 Control System platforms
+- Reduced hardware overhead compared to S+ and Simpl solutions
+- Quick development cycle
+- Shared resources made easily available
+- More flexibility with less code
+- Configurable using simple JSON files
+- Is awesome
 
 ---
 
@@ -47,14 +47,14 @@ Essentials is an open-source project and we encourage collaboration on this comm
 
 ### Open-source-collaborative workflow
 
-The `master` branch always contain the latest stable version.  The `development` branch is used for most development efforts.
+The `main` branch always contain the latest stable version. The `development` branch is used for most development efforts.
 
-[GitFlow](https://nvie.com/posts/a-successful-git-branching-model/) will be used as the workflow for this collaborative project.  To contribute, follow this process:
+[GitFlow](https://nvie.com/posts/a-successful-git-branching-model/) will be used as the workflow for this collaborative project. To contribute, follow this process:
 
 1. Fork this repository ([More Info](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/working-with-forks))
 2. Create a branch using standard GitFlow branch prefixes (feature/hotfix) followed by a descriptive name.
-    * Example: `feature/add-awesomeness` or `hotfix/really-big-oops`
-    * When working on a new feature or bugfix, branch from the `development` branch.  When working on a hotfix, branch from `master`.
+   - Example: `feature/add-awesomeness` or `hotfix/really-big-oops`
+   - When working on a new feature or bugfix, branch from the `development` branch. When working on a hotfix, branch from `main`.
 3. Make commits as necessary (often is better). And use concise, descriptive language, leveraging issue notation and/or [Closing Keywords](https://help.github.com/articles/closing-issues-using-keywords) to ensure any issues addressed by your work are referenced accordingly.
 4. When the scope of the work for your branch is complete, make sure to rebase your branch in case further progress has been made since the repo was forked
 5. Create a Pull Request to pull your branch into the appropriate branch in the main repository.
