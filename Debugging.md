@@ -117,6 +117,19 @@ RMC3>[16:34:05.819]App 1:28 Devices registered with Device Mangager:
 [16:34:05.848]App 1:  [tcp-1] Generic TCP 1
 [16:34:05.849]App 1:  [tcp-1-tcp]
 ```
+### Setdevicestreamdebug:[slot][devicekey][both/rx/tx/off]
+
+Enables debug for communication on a single device
+
+Example:
+
+```sh
+PRO3>setdevicestreamdebug:1 lights-1-com both
+
+[13:13:57.000]App 1:[lights-1-com] Sending 4 characters of text: 'test'
+
+PRO3>setdevicestreamdebug:1 lights-1-com off
+```
 
 ### Devprops:[slot][devicekey]
 
