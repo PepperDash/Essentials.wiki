@@ -7,7 +7,7 @@ By defining devices and a room in a JSON configuration file, Essentials can cont
 ## Included standalone room types
 
 * `EssentialsHuddleSpaceRoom` - Presentation-only Huddle Room
-  * Single display device
+  * Single display device (multiples supported if all displaying mirrored content)
   * Use the display's speakers or another device for audio
   * Any number of presentation sources
   * Fusion Room and Static Asset integration with device usage tracking and schedule awareness
