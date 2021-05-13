@@ -17,7 +17,10 @@
 * NEC Professional series
 * NEC PA series projector
 * Avocor VTF
-* Panasonic TH series
+* Panasonic TH series flat panels
+* Panasonic Projectors [(via plugin)](https://github.com/PepperDash/epi-display-panasonic-projectors)
+* LG Commercial series [(via plugin)](https://github.com/PepperDash/epi-display-lg)
+* Generic CEC control via HDMI [(via plugin)](https://github.com/PepperDash/epi-generic-cec-display)
 
 ## Lighting/Shading
 
@@ -41,6 +44,10 @@
 
 * Cisco CE series (C/SX/RoomKit)
 * Zoom Room
+
+## DSPs / Audio Codecs
+
+* BiAmp Tesira [(via plugin](https://github.com/PepperDash/epi-dsp-tesira)
 
 ## Crestron Devices
 
