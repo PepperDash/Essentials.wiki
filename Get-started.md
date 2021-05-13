@@ -1,5 +1,9 @@
 # Get started
 
+---
+[YouTube Video - Getting Started with PepperDash Essentials](https://youtu.be/FxEZtbpCwiQ)
+***
+
 ## Download or clone
 
 You may clone Essentials at <https://github.com/PepperDash/Essentials/tree/main>
