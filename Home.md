@@ -10,6 +10,7 @@ Essentials is a collection of C# libraries that can be used in many ways. It is 
 
 - [Download essentials build or clone repo](Get-started#)
 - [How to get started](Get-started)
+- [YouTube Video Series Playlist](https://youtube.com/playlist?list=PLKOoNNwgPFZdV5wDEBDZxTHu1KROspaBu)
 
 Or use the links to the right to navigate our documentation.
 
