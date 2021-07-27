@@ -14,8 +14,7 @@
 
 * Any IR display that implements standard RAD commands
 * Samsung MDC protocol (commercial)
-* NEC Professional series
-* NEC PA series projector
+* NEC Professional series flat panel
 * Avocor VTF
 * Panasonic TH series flat panels
 * Panasonic Projectors [(via plugin)](https://github.com/PepperDash/epi-display-panasonic-projectors)
