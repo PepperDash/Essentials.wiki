@@ -20,6 +20,7 @@
 * Panasonic Projectors [(via plugin)](https://github.com/PepperDash/epi-display-panasonic-projectors)
 * LG Commercial series [(via plugin)](https://github.com/PepperDash/epi-display-lg)
 * Generic CEC control via HDMI [(via plugin)](https://github.com/PepperDash/epi-generic-cec-display)
+* Crestron Certified Driver Display [(via plugin)](https://github.com/batourin/epi-display-ccd)
 
 ## Lighting/Shading
 
