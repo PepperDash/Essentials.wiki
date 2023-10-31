@@ -13,6 +13,8 @@
     * [GenericComm Bridging](GenericComm)
     * [RelayOutput Bridging](RelayOutput)
     * [Digital Input Bridging](DigitalInput)
+    * [IR Driver Bridging]()
+
 
 **Technical documentation**
 * [Essentials Architecture](Arch-summary)
