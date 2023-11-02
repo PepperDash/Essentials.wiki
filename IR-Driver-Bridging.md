@@ -48,56 +48,47 @@ The `useBridgeJoinMap` property implements `GenericIrControllerJoinMap.cs` to st
 
 ## GenericIrControllerJoinMap (Example)
 
-```json
-"joinstart": 101
-```
-
 ### Digitals
 
 | Join Number | Join Span | Description | Type                | Capabilities |
 | ----------- | --------- | ----------- | ------------------- | ------------ |
-| 101         | 1         | POWER       | Digital             | FromSIMPL    |
-| 102         | 1         | CH+         | Digital             | FromSIMPL    |
-| 103         | 1         | CH-         | Digital             | FromSIMPL    |
-| 104         | 1         | LAST        | Digital             | FromSIMPL    |
-| 105         | 1         | 0           | Digital             | FromSIMPL    |
-| 106         | 1         | 1           | Digital             | FromSIMPL    |
-| 107         | 1         | 2           | Digital             | FromSIMPL    |
-| 108         | 1         | 3           | Digital             | FromSIMPL    |
-| 109         | 1         | 4           | Digital             | FromSIMPL    |
-| 110         | 1         | 5           | Digital             | FromSIMPL    |
-| 111         | 1         | 6           | Digital             | FromSIMPL    |
-| 112         | 1         | 7           | Digital             | FromSIMPL    |
-| 113         | 1         | 8           | Digital             | FromSIMPL    |
-| 114         | 1         | 9           | Digital             | FromSIMPL    |
-| 115         | 1         | DIGIT_-     | Digital             | FromSIMPL    |
-| 116         | 1         | SELECT      | Digital             | FromSIMPL    |
-| 117         | 1         | UP_ARROW    | Digital             | FromSIMPL    |
-| 118         | 1         | DN_ARROW    | Digital             | FromSIMPL    |
-| 119         | 1         | LEFT_ARROW  | Digital             | FromSIMPL    |
-| 120         | 1         | RIGHT_ARROW | Digital             | FromSIMPL    |
-| 121         | 1         | ENTER       | Digital             | FromSIMPL    |
-| 122         | 1         | GUIDE       | Digital             | FromSIMPL    |
-| 123         | 1         | BACK        | Digital             | FromSIMPL    |
-| 124         | 1         | EXIT        | Digital             | FromSIMPL    |
-| 125         | 1         | MENU        | Digital             | FromSIMPL    |
-| 126         | 1         | INFO        | Digital             | FromSIMPL    |
-| 127         | 1         | PLAY        | Digital             | FromSIMPL    |
-| 128         | 1         | STOP        | Digital             | FromSIMPL    |
-| 129         | 1         | PAUSE       | Digital             | FromSIMPL    |
-| 130         | 1         | RSCAN       | Digital             | FromSIMPL    |
-| 131         | 1         | FSCAN       | Digital             | FromSIMPL    |
-| 132         | 1         | A           | Digital             | FromSIMPL    |
-| 133         | 1         | B           | Digital             | FromSIMPL    |
-| 134         | 1         | C           | Digital             | FromSIMPL    |
-| 135         | 1         | D           | Digital             | FromSIMPL    |
-| 136         | 1         | VOL+        | Digital             | FromSIMPL    |
-| 137         | 1         | VOL-        | Digital             | FromSIMPL    |
-| 138         | 1         | MUTE        | Digital             | FromSIMPL    |
-| 139         | 1         | POWER_ON    | Digital             | FromSIMPL    |
-| 140         | 1         | POWER_OFF   | Digital             | FromSIMPL    |
-| 141         | 1         | PAGE_UP     | Digital             | FromSIMPL    |
-| 142         | 1         | PAGE_DOWN   | Digital             | FromSIMPL    |
+| 1           | 1         | PLAY        | Digital             | FromSIMPL    |
+| 2           | 1         | STOP        | Digital             | FromSIMPL    |
+| 3           | 1         | PAUSE       | Digital             | FromSIMPL    |
+| 4           | 1         | FSCAN       | Digital             | FromSIMPL    |
+| 5           | 1         | RSCAN       | Digital             | FromSIMPL    |
+| 9           | 1         | POWER       | Digital             | FromSIMPL    |
+| 10          | 1         | 0           | Digital             | FromSIMPL    |
+| 11          | 1         | 1           | Digital             | FromSIMPL    |
+| 12          | 1         | 2           | Digital             | FromSIMPL    |
+| 13          | 1         | 3           | Digital             | FromSIMPL    |
+| 14          | 1         | 4           | Digital             | FromSIMPL    |
+| 15          | 1         | 5           | Digital             | FromSIMPL    |
+| 16          | 1         | 6           | Digital             | FromSIMPL    |
+| 17          | 1         | 7           | Digital             | FromSIMPL    |
+| 18          | 1         | 8           | Digital             | FromSIMPL    |
+| 19          | 1         | 9           | Digital             | FromSIMPL    |
+| 21          | 1         | ENTER       | Digital             | FromSIMPL    |
+| 22          | 1         | CH+         | Digital             | FromSIMPL    |
+| 23          | 1         | CH-         | Digital             | FromSIMPL    |
+| 27          | 1         | POWER_ON    | Digital             | FromSIMPL    |
+| 28          | 1         | POWER_OFF   | Digital             | FromSIMPL    |
+| 30          | 1         | LAST        | Digital             | FromSIMPL    |
+| 41          | 1         | BACK        | Digital             | FromSIMPL    |
+| 42          | 1         | GUIDE       | Digital             | FromSIMPL    |
+| 43          | 1         | INFO        | Digital             | FromSIMPL    |
+| 44          | 1         | MENU        | Digital             | FromSIMPL    |
+| 45          | 1         | UP_ARROW    | Digital             | FromSIMPL    |
+| 46          | 1         | DN_ARROW    | Digital             | FromSIMPL    |
+| 47          | 1         | LEFT_ARROW  | Digital             | FromSIMPL    |
+| 48          | 1         | RIGHT_ARROW | Digital             | FromSIMPL    |
+| 49          | 1         | SELECT      | Digital             | FromSIMPL    |
+| 54          | 1         | PAGE_UP     | Digital             | FromSIMPL    |
+| 55          | 1         | PAGE_DOWN   | Digital             | FromSIMPL    |
+| 61          | 1         | A           | Digital             | FromSIMPL    |
+| 62          | 1         | B           | Digital             | FromSIMPL    |
+| 63          | 1         | C           | Digital             | FromSIMPL    |
+| 64          | 1         | D           | Digital             | FromSIMPL    |
 
 ### Analogs
 
