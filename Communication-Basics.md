@@ -10,7 +10,7 @@ In networked A/V systems, devices can use many different methods of communicatio
 * `PepperDash.Core.GenericSshClient`
 * `PepperDash.Core.GenericSecureTcpIpClient`
 * `PepperDash.Essentials.Core.ComPortController`
-* `PepperDash.Essentilas.Core.StatusMonitorBase`
+* `PepperDash.Essentials.Core.StatusMonitorBase`
 
 ## IBasicCommunication and ISocketStatus
 
