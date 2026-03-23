@@ -11,6 +11,7 @@
   * [Join Maps](JoinMaps)
   * [Bridging to Hardware Resources](Bridging-To-Hardware-Resources)
     * [GenericComm Bridging](GenericComm)
+      * [SIMPL ComBridge Object](SIMPL-Com-Bridging)
     * [RelayOutput Bridging](RelayOutput)
     * [Digital Input Bridging](DigitalInput)
     * [IR Driver Bridging](IR-Driver-Bridging)
